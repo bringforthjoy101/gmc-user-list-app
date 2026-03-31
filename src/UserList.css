@@ -1,0 +1,92 @@
+.user-list-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #e94560;
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #a8b2d8;
+  margin-bottom: 40px;
+  font-size: 0.95rem;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.user-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(233, 69, 96, 0.2);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  backdrop-filter: blur(10px);
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(233, 69, 96, 0.2);
+  border-color: rgba(233, 69, 96, 0.5);
+}
+
+.user-avatar {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e94560, #0f3460);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: white;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  color: #ccd6f6;
+  font-size: 1.05rem;
+  margin: 0 0 4px;
+}
+
+.user-username {
+  color: #e94560;
+  font-size: 0.85rem;
+  margin: 0 0 10px;
+}
+
+.user-detail {
+  color: #8892b0;
+  font-size: 0.82rem;
+  margin: 4px 0;
+}
+
+.user-detail a {
+  color: #64ffda;
+  text-decoration: none;
+}
+
+.user-detail a:hover {
+  text-decoration: underline;
+}
